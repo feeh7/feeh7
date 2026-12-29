@@ -6,7 +6,7 @@ Tenho experiência prática no ciclo completo de planejamento de software (*SDLC
 
  **Formação Técnico-Acadêmica:**
 - **Técnico em Análise e Desenvolvimento de Sistemas** — Etec Prefeito Alberto Feres
-- **Tecnólogo em Desenvolvimento de Software Multiplataforma ** (FATEC 1/2)
+- **Tecnólogo em Desenvolvimento de Software Multiplataforma** (FATEC 1/2)
 
  **Nível de Conhecimento e Foco:**
 - **Principais Tecnologias (Domínio Prático):** **Django (Python)**, desenvolvimento web, modelagem relacional de dados e **SQL (MySQL)**.
