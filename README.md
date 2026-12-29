@@ -5,8 +5,8 @@ Desenvolvedor com foco na criação de soluções eficientes e regras de negóci
 Tenho experiência prática no ciclo completo de planejamento de software (*SDLC*) — desde a análise de viabilidade de negócios (SWOT, PESTEL), engenharia de requisitos e modelagem de banco de dados (MER/DER) até a codificação e estruturação de dados.
 
  **Formação Técnico-Acadêmica:**
-- **Técnico em Desenvolvimento de Sistemas** — Etec Prefeito Alberto Feres
-- Preparatório contínuo para graduação focada em Tecnologia (FATEC)
+- **Técnico em Análise e Desenvolvimento de Sistemas** — Etec Prefeito Alberto Feres
+- **Tecnólogo em Desenvolvimento de Software Multiplataforma ** (FATEC 1/2)
 
  **Nível de Conhecimento e Foco:**
 - **Principais Tecnologias (Domínio Prático):** **Django (Python)**, desenvolvimento web, modelagem relacional de dados e **SQL (MySQL)**.
